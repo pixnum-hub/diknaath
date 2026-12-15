@@ -1,0 +1,28 @@
+DikNaath — Windows PWA (installable web app)
+============================================
+
+A PWA must be opened from a web address (https://...). Double-clicking
+index.html will NOT offer installation — that is a browser rule.
+
+STEP 1 — Put this folder online (free, no commands needed)
+  Option A: Netlify Drop
+     Go to app.netlify.com/drop in your browser and drag this whole
+     "DikNaath-Windows-PWA" folder onto the page. You get an https link.
+  Option B: GitHub Pages
+     Upload all files in this folder to a GitHub repository using the
+     "Add file > Upload files" button, then turn on
+     Settings > Pages. 
+  (Upload the CONTENTS of the folder so index.html sits at the top level.)
+
+STEP 2 — Install on Windows
+  1. Open your link in Microsoft Edge or Google Chrome.
+  2. Click the "Install" icon at the right end of the address bar
+     (or menu > Apps > Install this site as an app).
+  3. Choose to pin it to the Start menu / taskbar / desktop.
+  DikNaath now opens in its own window with the compass icon, just like
+  a normal Windows app, and works offline after the first visit.
+
+Updating later: upload the new files over the old ones. Installed copies
+refresh automatically on next launch.
+
+© Manik Roy
