@@ -1,2 +1,0 @@
-# diknaath
-Vastu Compass App
